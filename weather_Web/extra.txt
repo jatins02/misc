@@ -1,0 +1,13 @@
+api key: 
+ebb1b4f392ed92236c6c7d0926262fa0
+
+
+
+def get_weather(self):
+        api_key = "2b3543d8297ce2003af79e6240870431"
+        city = self.city_input.text()
+        url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}"
+       
+
+
+

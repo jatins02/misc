@@ -1,0 +1,40 @@
+body{
+    text-align: center;
+}
+
+#heading{
+    font-family: helvetica;
+    font-size: 2.2rem;
+    /*text-shadow: 4px 1px 5px hsl(271, 49%, 69%);*/
+    text-decoration: underline;
+    /*text-decoration-style: double;*/
+}
+
+#info-heading{
+    font-size: 1rem;
+}
+
+.buttons{
+    background-color: hsl(203, 88%, 76%);
+    border: 3px solid;
+    height: 110px;
+    width: 110px;
+    border-radius: 55px;
+    margin-right: 18px;
+    font-size: 4.5rem;
+    margin-bottom: 35px;
+}
+.buttons:hover{
+    background-color: hsl(203, 88%, 55%);
+}
+
+.choicelabel{
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: helvetica;
+}
+
+#result{
+    font-family: monospace;
+    font-size: 2.5rem;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWeb</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/fd14e311be.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="units">
+        <label id="unit_selection">select a unit system</label>
+        <button id="metric" class="unit selected">metric</button>
+        <button id="imperial" class="unit">imperial</button>
+        <button id="standard" class="unit">standard</button>
+    </div>
+
+    <div class="container">
+        <label id="tempLabel" class="infochild"></label>
+        <label id="emojiLabel" class="infochild"></label>
+        <label id="weatherDescLabel" class="infochild"></label>
+        <label id="windLabel" class="infochild"></label>
+        <input id="searchBox" class="infochild" placeholder="Enter name of place">
+        <button id="searchIcon" class="infochild" onclick="searchbtnclicked()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

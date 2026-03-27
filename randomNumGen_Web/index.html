@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Random Number Generator</h1>
+    
+    <div id="mainDiv">
+        <label id="warningLabel">press "Submit" before generating new number</label><br><br><br><br>
+        <label id="centralLabel">0</label> <br>
+
+        <div id="inputDiv">
+            <div id="max">
+                <label id="minValLabel" class="inputLabel">Min.</label>
+                <input id="minValInput" type="text" class="input" style="margin-left: 4px;">
+            </div>
+            
+            <div>
+                <label id="maxValLabel" class="inputLabel">Max.</label>
+                <input id="maxValInput" type="text" class="input">
+            </div>
+            
+            <button id="submitBtn">Submit</button>
+        </div>
+
+        <br>
+
+        <div id="buttons">
+            <button id="resetBtn" class="Btns">RESET</button>
+            <button id="genBtn" class="Btns">GENERATE</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
